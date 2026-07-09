@@ -1,7 +1,5 @@
 from fastapi import FastAPI
+from app.routers.home import router
+
 app=FastAPI()
-
-
-@app.get("/")
-def home():
-    return {"message":"LearningHubPro running successfully"}
+app.include_router(router)
